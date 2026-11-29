@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SpendWise helps you track expenses, manage your budget and monitor your spending.">
+    <title>SpendWise | Personal Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">SpendWise</h2>
+
+            <nav>
+                <a href="#dashboard" class="active">Dashboard</a>
+                <a href="#transactions">Transactions</a>
+                <a href="#budget">Budget</a>
+                <a href="#reports">Reports</a>
+                <a href="#settings">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="topbar">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, Suleiman!</p>
+                </div>
+
+                <div class="profile">
+                    <span>SM</span>
+                </div>
+            </header>
+
+            <!-- Summary Cards -->
+            <section class="summary-cards" id="dashboard">
+
+                <article class="card">
+                    <h3>Total Balance</h3>
+                    <p class="amount" id="totalBalance">KSh 0</p>
+                </article>
+
+                <article class="card">
+                    <h3>Total Income</h3>
+                    <p class="amount income" id="totalIncome">KSh 0</p>
+                </article>
+
+                <article class="card">
+                    <h3>Total Expenses</h3>
+                    <p class="amount expense" id="totalExpenses">KSh 0</p>
+                </article>
+
+            </section>
+
+            <!-- Transactions -->
+            <section class="transactions" id="transactions">
+
+                <div class="section-heading">
+                    <h2>Recent Transactions</h2>
+                </div>
+
+                <form id="transactionForm">
+
+                    <div class="form-group">
+                        <label for="description">Description</label>
+                        <input
+                            type="text"
+                            id="description"
+                            placeholder="e.g. Shopping"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Amount (KSh)</label>
+                        <input
+                            type="number"
+                            id="amount"
+                            min="0.01"
+                            step="0.01"
+                            placeholder="Enter amount"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="type">Transaction Type</label>
+                        <select id="type" required>
+                            <option value="income">Income</option>
+                            <option value="expense">Expense</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Add Transaction</button>
+
+                </form>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Description</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="transactionList">
+                            <tr>
+                                <td colspan="4">No transactions yet.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <!-- Budget -->
+            <section class="budget-section" id="budget">
+                <h2>Monthly Budget</h2>
+
+                <form id="budgetForm">
+                    <label for="budgetAmount">Set Monthly Budget (KSh)</label>
+
+                    <input
+                        type="number"
+                        id="budgetAmount"
+                        min="0.01"
+                        step="0.01"
+                        placeholder="Enter your budget"
+                        required
+                    >
+
+                    <button type="submit">Set Budget</button>
+                </form>
+
+                <p id="budgetDisplay">Monthly Budget: KSh 0</p>
+                <p id="budgetRemaining">Remaining Budget: KSh 0</p>
+            </section>
+
+            <!-- Reports -->
+            <section class="reports-section" id="reports">
+                <h2>Spending Overview</h2>
+                <p id="reportSummary">Your spending report will appear here.</p>
+            </section>
+
+            <!-- Settings -->
+            <section class="settings-section" id="settings">
+                <h2>Settings</h2>
+                <p>SpendWise Personal Budget Tracker</p>
+                <button type="button" id="clearData">Clear All Data</button>
+            </section>
+
+            <!-- Footer -->
+            <footer>
+                <p>&copy; 2026 SpendWise. All rights reserved.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
