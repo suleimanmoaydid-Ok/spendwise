@@ -23,9 +23,7 @@ The application provides a simple and user-friendly interface for managing perso
 - Repository Visibility: Public
 - GitHub Repository: https://github.com/suleimanmoaydid-Ok/spendwise
 
-## Live Netlify Website URL
-
-To be updated after successful deployment.
+## Live Netlify Website URL:https://spendwise-o2lu.netlify.app/
 
 ## Deployment Process Summary
 
